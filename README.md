@@ -89,6 +89,7 @@ Browse our collection of 100+ mini-projects organized by category:
 - [Encryption Tool](./Encryption) - Basic encryption/decryption
 - [Port Scanner](./portscanner) - Network security tool
 - [MAC Address Changer](./MAC_Address_changer) - Network utility
+- [CSV to Markdown](./csv-to-markdown) - Convert CSV files to Markdown tables
 
 ### Data & Scraping
 - [Amazon Review Scraper](./Amazon_Review_Scrapper) - Extract product reviews
